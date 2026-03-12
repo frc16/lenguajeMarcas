@@ -1,0 +1,20 @@
+*{
+    box-sizing: border-box;
+}
+.padre{
+    background-color: bisque;
+    height: 150px;
+    width: 250px;
+    margin:20px;
+    padding: 10px;
+    display: flex;
+    flex-direction: row-reverse;
+    border-radius: 10px;
+    opacity: 0.5;
+}
+.padre div{
+    background-color: rgb(165, 165, 243);
+    border: 1px solid black;
+    height: 100px;
+    font-size: 15px;
+}
